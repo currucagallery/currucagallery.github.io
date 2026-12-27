@@ -42,13 +42,13 @@ footer{padding:16px 40px;border-top:1px solid rgba(0,0,0,.05)} .redline{height:1
 
 <div class="artist-row" data-url="https://www.sakikoyamaoka.com" data-name="Sakiko YAMAOKA"><div><div class="artist-name">Sakiko YAMAOKA</div><div class="artist-sub">sakikoyamaoka.com</div><span class="badge badge-live">LIVE</span></div></div>
 
-<div class="artist-row" data-url="artistsSC/maxHorde.html" data-name="Max HORDE"><div><div class="artist-name">Max HORDE</div><div class="artist-sub">artistsSC/maxHorde.html</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="maxHorde.html" data-name="Max HORDE"><div><div class="artist-name">Max HORDE</div><div class="artist-sub">maxHorde.html</div><span class="badge">GALERIE</span></div></div>
 
 <div class="artist-row" data-url="https://www.wizya.net/flying-carpet.htm" data-name="TAPIS VOLANT"><div><div class="artist-name">TAPIS VOLANT</div><div class="artist-sub">wizya.net/flying-carpet</div><span class="badge badge-live">LIVE</span></div></div>
-<div class="artist-row" data-url="artistsSC/Ewelina-Barat-Szakinska.htm" data-name="Ewelina Barat Szakińska"><div><div class="artist-name">Ewelina Barat Szakińska</div><div class="artist-sub">Warszawa 1996</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="Ewelina-Barat-Szakinska.htm" data-name="Ewelina Barat Szakińska"><div><div class="artist-name">Ewelina Barat Szakińska</div><div class="artist-sub">Warszawa 1996</div><span class="badge">GALERIE</span></div></div>
 
-<div class="artist-row" data-url="artistsSC/jerzyKosalka.htm" data-name="Jerzy KOSALKA"><div><div class="artist-name">Jerzy KOSALKA</div><div class="artist-sub">Będzin 1955</div><span class="badge">GALERIE</span></div></div>
-<div class="artist-row" data-url="artistsSC/artMorph.htm" data-name="Arthur MORPH"><div><div class="artist-name">Arthur MORPH</div><div class="artist-sub">object</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="jerzyKosalka.htm" data-name="Jerzy KOSALKA"><div><div class="artist-name">Jerzy KOSALKA</div><div class="artist-sub">Będzin 1955</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="artMorph.htm" data-name="Arthur MORPH"><div><div class="artist-name">Arthur MORPH</div><div class="artist-sub">object</div><span class="badge">GALERIE</span></div></div>
 <div class="artist-row" data-url="https://www.alainsnyers.fr" data-name="Alain SNYERS"><div><div class="artist-name">Alain SNYERS</div><div class="artist-sub">alainsnyers.fr</div><span class="badge badge-live">LIVE</span></div></div>
 <div class="artist-row" data-url="https://www.miloshluczynski.com" data-name="Milosh LUCZYNSKI"><div><div class="artist-name">Milosh LUCZYNSKI</div><div class="artist-sub">miloshluczynski.com</div><span class="badge badge-live">LIVE</span></div></div>
 
@@ -80,7 +80,7 @@ function loadInMainFrame(url,name){
   title.textContent=name;
   frame.src=url;
 
-  if(url.startsWith('artistsSC/')){
+  if(url.startsWith('')){
     openExternal.style.display='none';
   } else {
     openExternal.href=url;
