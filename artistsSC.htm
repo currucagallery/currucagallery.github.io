@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTISTS - SYLVIE CURRUCA GALERIE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#fff} a{color:#333;text-decoration:none}
+.grid{display:grid;grid-template-columns:21% 79%;min-height:100vh;max-width:1920px;margin:0 auto}
+aside{border-right:1px solid rgba(0,0,0,.1);padding:56px 32px;position:sticky;top:0;height:100vh;background:#fff}
+.nav-link{color:#8F8989;font-weight:700;font-size:15px;text-transform:uppercase;display:block;margin-bottom:16px}
+.content-area{display:flex;flex-direction:column;min-height:100vh}
+header{border-bottom:1px solid rgba(0,0,0,.05);padding:28px 40px} header h1{color:#CCCCCC;font-size:28px;font-weight:700}
+.main-split{display:flex;flex:1;min-height:0}
+.list-panel{width:380px;min-width:380px;border-right:1px solid rgba(0,0,0,.1);background:#fff}
+.viewer-panel{flex:1;display:flex;flex-direction:column;background:#fff;min-width:0}
+.artist-row{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;border-bottom:1px solid rgba(0,0,0,.06);cursor:pointer}
+.artist-row:hover{background:#f5f5f5}
+.artist-row.active{background:#000;color:#fff} .artist-row.active .artist-sub{color:#bbb}
+.artist-name{font-size:16px;font-weight:700;text-transform:uppercase} .artist-sub{font-size:10px;color:#888;margin-top:2px}
+.badge{font-size:9px;padding:2px 6px;border:1px solid #ddd;border-radius:3px;color:#555} .badge-live{background:#000;color:#fff;border-color:#000}
+.viewer{flex:1;display:flex;flex-direction:column}
+.viewer-header{padding:10px 14px;background:#000;color:#fff;font-size:11px;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center}
+.viewer-header a{color:#fff;border:1px solid #fff;padding:4px 8px}
+#detailFrame{width:100%;flex:1;border:0;background:#fff;min-height:700px}
+footer{padding:16px 40px;border-top:1px solid rgba(0,0,0,.05)} .redline{height:1px;background:red} .contact{color:#FF0066;font-weight:700}
+@media(max-width:768px){.grid{grid-template-columns:1fr} aside{position:relative;height:auto} .main-split{flex-direction:column} .list-panel{width:100%;min-width:0} }
+</style>
+</head>
+<body>
+<div class="grid">
+<aside>
+<nav>
+<a href="index.html" class="nav-link">GALERIE</a>
+<a href="artistsSC.htm" class="nav-link" style="color:#000">ARTISTES</a>
+<a href="collection-artistsSC.htm" class="nav-link">COLLECTION</a>
+</nav>
+</aside>
+<div class="content-area">
+<header><h1>SYLVIA CURRUCA GALLERY - ARTISTES</h1></header>
+<div class="main-split">
+<div class="list-panel">
+<div style="padding:12px 24px;font-size:10px;letter-spacing:0.2em;color:#999">ARTISTES</div>
+
+<div class="artist-row" data-url="https://www.sakikoyamaoka.com" data-name="Sakiko YAMAOKA"><div><div class="artist-name">Sakiko YAMAOKA</div><div class="artist-sub">sakikoyamaoka.com</div><span class="badge badge-live">LIVE</span></div></div>
+
+<div class="artist-row" data-url="artistsSC/maxHorde.html" data-name="Max HORDE"><div><div class="artist-name">Max HORDE</div><div class="artist-sub">artistsSC/maxHorde.html</div><span class="badge">GALERIE</span></div></div>
+
+<div class="artist-row" data-url="https://www.wizya.net/flying-carpet.htm" data-name="TAPIS VOLANT"><div><div class="artist-name">TAPIS VOLANT</div><div class="artist-sub">wizya.net/flying-carpet</div><span class="badge badge-live">LIVE</span></div></div>
+<div class="artist-row" data-url="artistsSC/Ewelina-Barat-Szakinska.htm" data-name="Ewelina Barat Szakińska"><div><div class="artist-name">Ewelina Barat Szakińska</div><div class="artist-sub">Warszawa 1996</div><span class="badge">GALERIE</span></div></div>
+
+<div class="artist-row" data-url="artistsSC/jerzyKosalka.htm" data-name="Jerzy KOSALKA"><div><div class="artist-name">Jerzy KOSALKA</div><div class="artist-sub">Będzin 1955</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="artistsSC/artMorph.htm" data-name="Arthur MORPH"><div><div class="artist-name">Arthur MORPH</div><div class="artist-sub">object</div><span class="badge">GALERIE</span></div></div>
+<div class="artist-row" data-url="https://www.alainsnyers.fr" data-name="Alain SNYERS"><div><div class="artist-name">Alain SNYERS</div><div class="artist-sub">alainsnyers.fr</div><span class="badge badge-live">LIVE</span></div></div>
+<div class="artist-row" data-url="https://www.miloshluczynski.com" data-name="Milosh LUCZYNSKI"><div><div class="artist-name">Milosh LUCZYNSKI</div><div class="artist-sub">miloshluczynski.com</div><span class="badge badge-live">LIVE</span></div></div>
+
+</div>
+<div class="viewer-panel">
+<div class="viewer">
+  <div class="viewer-header">
+    <span id="detailTitle">Sélectionnez un artiste</span>
+    <a id="openExternal" href="#" target="_blank" style="display:none">Ouvrir ↗</a>
+  </div>
+  <iframe id="detailFrame" name="detail" src="about:blank"></iframe>
+</div>
+</div>
+</div>
+<footer><div style="margin-top:12px"><a href="contact.html" class="contact">contact</a></div></footer>
+</div>
+</div>
+<script>
+const rows=document.querySelectorAll('.artist-row');
+const frame=document.getElementById('detailFrame');
+const title=document.getElementById('detailTitle');
+const openExternal=document.getElementById('openExternal');
+
+function loadInMainFrame(url,name){
+  rows.forEach(r=>r.classList.remove('active'));
+  rows.forEach(r=>{
+    if(r.getAttribute('data-url')===url) r.classList.add('active');
+  });
+  title.textContent=name;
+  frame.src=url;
+
+  if(url.startsWith('artistsSC/')){
+    openExternal.style.display='none';
+  } else {
+    openExternal.href=url;
+    openExternal.style.display='inline-block';
+  }
+}
+
+rows.forEach(row=>{
+  row.addEventListener('click',()=>{
+    loadInMainFrame(row.getAttribute('data-url'),row.getAttribute('data-name'));
+  });
+});
+</script>
+</body></html>

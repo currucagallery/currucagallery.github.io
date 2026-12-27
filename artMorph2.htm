@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Morph - Curruca Gallery</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family:Arial,Helvetica,sans-serif; background:#fff; color:#111; margin:0; padding:0; }
+a { color:#111; }
+.wrap { max-width:1200px; margin:0 auto; padding:0 20px 60px; }
+/* GORA - to co zniknelo */
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:15px 0; border-bottom:1px solid #ddd; font-size:12px; letter-spacing:1px; text-transform:uppercase; flex-wrap:wrap; gap:10px; }
+.topbar .left a, .topbar .right a { margin-right:15px; text-decoration:none; }
+.topbar .right a.active { font-weight:bold; text-decoration:underline; }
+h1 { font-size:36px; font-weight:normal; letter-spacing:1px; margin:20px 0 5px; }
+/* UKLAD: LEWY BOK + PRAWA GALERIA */
+.layout { display:flex; gap:30px; margin-top:20px; align-items:flex-start; }
+.sidebar { width:280px; flex-shrink:0; font-size:13px; line-height:1.7; }
+.sidebar h2 { font-size:13px; text-transform:uppercase; letter-spacing:1px; border-bottom:1px solid #ddd; padding-bottom:8px; }
+.sidebar img.portrait { width:100%; height:auto; border:1px solid #ddd; display:block; margin:10px 0; }
+.main { flex:1; min-width:0; }
+figure { margin:0 0 35px; }
+figure img { width:100%; height:auto; display:block; border:1px solid #ddd; }
+figcaption { font-size:11px; letter-spacing:1px; text-transform:uppercase; color:#666; margin-top:8px; }
+.newbox { border:1px solid #111; padding:20px; text-align:center; font-size:13px; line-height:1.6; margin-top:40px; }
+footer { font-size:11px; color:#777; border-top:1px solid #ddd; padding-top:15px; margin-top:30px; }
+/* TELEFON - lewy bok spada pod gore, nic nie znika */
+@media (max-width:800px) {
+  .layout { flex-direction:column; }
+  .sidebar { width:100%; }
+  h1 { font-size:28px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- GORA - linki ktore zniknely -->
+<div class="topbar">
+  <div class="left">
+    <a href="https://www.currucagallery.net/artistsSC.htm">Sylvie Curruca Galerie / Artists</a>
+  </div>
+  <div class="right">
+    <a href="artMorph-Biographie.htm">Biography / Biographie</a>
+    <a href="ArtMorph-Portrait.htm">Portrait</a>
+    <a href="artMorph.htm" class="active">EN</a>
+    <a href="artMorph_pl.htm">PL / Wersja polska</a>
+  </div>
+</div>
+
+<h1>ARTHUR MORPH</h1>
+<p style="font-size:13px;color:#555;">CUBE-MAZE SERIES - Drawings, risograph, sculpture</p>
+
+<div class="layout">
+
+<!-- LEWY BOK - info -->
+<aside class="sidebar">
+  <h2>Arthur Morph</h2>
+  <img class="portrait" src="ArtMorph-Portrait.jpg" alt="Arthur Morph portrait">
+  <p><b>Arthur Morph</b><br>
+  Artist working with cube, maze and labyrinth.<br>
+  Drawing becomes sculpture, sculpture becomes print.</p>
+  <p><b>Series:</b><br>
+  Cube-Maze<br>
+  Origin / Replication / Dissolution</p>
+  <p><b>Medium:</b><br>
+  Risograph, drawing, concrete, installation</p>
+  <p><b>Links:</b><br>
+  <a href="arthurMorphBiographie.htm">Biography</a><br>
+  <a href="ArtMorph-Portrait.htm">Portrait page</a><br>
+  <a href="ArthurMorph.htm">New Variations 2026</a><br>
+  <a href="artMorph-pl.htm">Wersja polska / PL</a></p>
+</aside>
+
+<!-- PRAWA STRONA - galeria -->
+<main class="main">
+  <figure><img src="artMorph1.jpg" alt="Arthur Morph 1"><figcaption>Fig.01 - Triptych - Origin / Replication / Dissolution</figcaption></figure>
+  <figure><img src="artMorph2.jpg" alt="Arthur Morph 2"><figcaption>Fig.02 - Cube-Maze</figcaption></figure>
+  <figure><img src="artMorph3.jpg" alt="Arthur Morph 3"><figcaption>Fig.03 - Main - Hand</figcaption></figure>
+  <figure><img src="artMorph4.jpg" alt="Arthur Morph 4"><figcaption>Fig.04 - Objet / Etude - Concrete</figcaption></figure>
+
+  <div class="newbox">
+    <b>NEW VARIATIONS 2026</b><br>
+    <a href="ArthurMorph.htm">Arthur Morph - Cube-Maze Series - 3 versions + 4th Hand + Cube</a><br>
+    <span style="color:#777;font-size:11px;">Triptych / Main Hand / Colour Study / Hand IV / Cube</span>
+  </div>
+</main>
+
+</div>
+
+<footer>Curruca Gallery - Arthur Morph - 2026<br><a href="https://www.currucagallery.net/artistsSC.htm">Back to Artists</a></footer>
+</div>
+</body>
+</html>
