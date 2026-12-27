@@ -1,22 +1,197 @@
-<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mentions légales — Curruca Gallery</title>
-<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}body{background:#fff;color:#222;padding:48px;max-width:800px;margin:0 auto}h1{font-size:24px;margin-bottom:24px}h2{font-size:15px;text-transform:uppercase;letter-spacing:.1em;margin:28px 0 8px}p{font-size:14px;line-height:1.6}a{color:#333}</style></head>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions légales - Curruca Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      background: #fff;
+      color: #222;
+    }
+    a {
+      color: #333;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #000;
+      text-decoration: underline;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 21% 79%;
+      min-height: 100vh;
+      max-width: 1920px;
+      margin: 0 auto;
+    }
+    aside {
+      border-right: 1px solid rgba(0, 0, 0, 0.1);
+      padding: 56px 32px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      background: #fff;
+    }
+    .nav-link {
+      color: #8F8989;
+      font-weight: 700;
+      font-size: 15px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 16px;
+    }
+    .nav-link.active {
+      color: #000;
+    }
+    header {
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    header h1 {
+      color: #CCCCCC;
+      font-size: 24px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .content {
+      padding: 40px;
+      max-width: 800px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .content h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      margin: 28px 0 8px;
+      letter-spacing: .06em;
+    }
+    .content p {
+      margin: 6px 0;
+      color: #333;
+    }
+    .meta {
+      border-top: 1px solid #eee;
+      margin-top: 12px;
+      padding-top: 12px;
+    }
+    .meta div {
+      margin: 4px 0;
+    }
+    .meta span {
+      color: #999;
+      font-size: 11px;
+      text-transform: uppercase;
+      min-width: 140px;
+      display: inline-block;
+    }
+    footer {
+      padding: 30px 40px;
+      font-size: 10px;
+      color: #BBB;
+      text-align: center;
+    }
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      aside {
+        position: relative;
+        height: auto;
+        border-bottom: 1px solid #eee;
+      }
+    }
+  </style>
+</head>
 <body>
-<h1>MENTIONS LÉGALES - CURRUCA GALLERY</h1>
-<h2>Identification de l'éditeur</h2>
-<p>Curruca Gallery<br>mailto: info(at)currucagallery.net</p>
-<h2>Directeur de la publication</h2>
-<p>R.Piegza</p>
-<h2>Hébergeur</h2>
-<p>Online SAS (Scaleway)<br>Adresse : 8 rue de la Ville l'Évêque, 75008 Paris, France<br>Téléphone : +33 1 84 13 00 00</p>
-<h2>Propriété intellectuelle</h2>
-<p>Tous les contenus présents sur ce site, y compris textes, images, logos, vidéos, sont la propriété exclusive de Curruca Gallery ou de ses partenaires. Toute reproduction, distribution, modification ou utilisation sans autorisation est interdite.</p>
-<h2>Données personnelles</h2>
-<p>Les données collectées sont utilisées uniquement pour la gestion des relations avec les visiteurs et clients. Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant. Pour exercer ces droits, contactez-nous à : info(at)currucagallery.net</p>
-<h2>Conditions générales</h2>
-<p>La galerie ne vend pas, elle assure un contact direct avec les artistes et la collection est uniquement destinée aux expositions.</p>
-<h2>Médiation de la consommation</h2>
-<p>Conformément aux dispositions du Code de la consommation concernant « le processus de médiation des litiges de la consommation », après nous avoir sollicités et à défaut de réponse vous satisfaisant, vous avez la possibilité de recourir gratuitement à une procédure de médiation de la consommation auprès de :<br>CM2C<br>49 rue de Ponthieu<br>75 008 PARIS<br>Tel : 01 89 47 00 14<br>Site internet : https://www.cm2c.net/declarer-un-litige.php<br>Mail : litiges@cm2c.net</p>
-<p style="margin-top:32px"><a href="index.html">← Retour à l'accueil</a></p>
-<p style="margin-top:16px;font-size:11px;color:#999">© 2026 Curruca Gallery</p>
-</body></html>
+  <div class="grid">
+    <aside>
+      <nav>
+      </nav>
+    </aside>
+    <main class="content">
+      <header>
+        <h1>Mentions légales - Curruca Gallery</h1>
+      </header>
+
+      <section>
+        <h2>Identification de l’éditeur</h2>
+        <p>Curruca Gallery</p>
+        <p>mailto: info(at)currucagallery.net</p>
+      </section>
+
+      <section>
+        <h2>Directeur de la publication</h2>
+        <p>R.Piegza</p>
+      </section>
+
+      <section>
+        <h2>Hébergeur</h2>
+        <p>GitHub Pages</p>
+        <p>Adresse : 88 Colin P. Kelly Jr. St.
+San Francisco, CA 94107</p>
+        <p></p>
+      </section>
+
+      <section>
+        <h2>Propriété intellectuelle</h2>
+        <p>
+          Tous les contenus présents sur ce site, y compris textes, images, logos, vidéos, sont la propriété exclusive de Curruca Gallery ou de ses partenaires.
+          Toute reproduction, distribution, modification ou utilisation sans autorisation est interdite.
+        </p>
+      </section>
+
+      <section>
+        <h2>Données personnelles</h2>
+        <p>
+          Les données collectées sont utilisées uniquement pour la gestion des relations avec les visiteurs et clients.
+          Conformément au RGPD, vous disposez d’un droit d’accès, de rectification et de suppression des données vous concernant.
+          Pour exercer ces droits, contactez-nous à : info(at)currucagallery.net
+        </p>
+      </section>
+
+      <section>
+        <h2>Conditions générales</h2>
+        <p>
+          La galerie ne vend pas, elle assure un contact direct avec les artistes et la collection est uniquement destinée aux expositions.
+        </p>
+      </section>
+
+      <section>
+        <h2>Médiation de la consommation</h2>
+        <p>
+          Conformément aux dispositions du Code de la consommation concernant « le processus de médiation des litiges de la consommation », après nous avoir sollicités et à défaut de réponse vous satisfaisant, vous avez la possibilité de recourir gratuitement à une procédure de médiation de la consommation auprès de :
+        </p>
+        <p style="margin-top:12px;">
+          <strong>CM2C</strong><br>
+          49 rue de Ponthieu<br>
+          75 008 PARIS<br>
+          Tel : 01 89 47 00 14<br>
+          Site internet : <a href="https://www.cm2c.net/declarer-un-litige.php" target="_blank" rel="noopener">https://www.cm2c.net/declarer-un-litige.php</a><br>
+          Mail : <a href="mailto:litiges@cm2c.net">litiges@cm2c.net</a>
+        </p>
+      </section>
+
+      <footer class="footer wrap">
+        <div class="footer-box">
+          <div>Mentions légales</div>
+          <div class="footer-links">
+            <a href="index.html">← Retour à l'accueil</a>
+          </div>
+        </div>
+        <div style="margin-top:16px;">
+          &copy; 2026 Curruca Gallery
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
